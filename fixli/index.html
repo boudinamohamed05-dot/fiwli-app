@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fixli - Professional Home Services Morocco</title>
+    <meta name="description" content="Fixli connects you with the best professional artisans in Morocco. Find plumbers, electricians, and more with verified reviews and direct contact.">
+    <meta name="keywords" content="artisans, Morocco, home services, plumbing, electricity, Casablanca, Marrakech, Rabat, handyman">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fixli.ma/">
+    <meta property="og:title" content="Fixli - Professional Home Services Morocco">
+    <meta property="og:description" content="Connect with trusted local artisans for all your home needs. Verified profiles and direct contact.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=1200&auto=format&fit=crop">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://fixli.ma/">
+    <meta property="twitter:title" content="Fixli - Professional Home Services Morocco">
+    <meta property="twitter:description" content="Connect with trusted local artisans for all your home needs. Verified profiles and direct contact.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=1200&auto=format&fit=crop">
+
+    <link rel="canonical" href="https://fixli.ma/" />
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              fixli: {
+                navy: '#0A0F1E',
+                orange: '#FF5C00',
+                indigo: '#4F46E5',
+                slate: '#F8FAFC'
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+              outfit: ['Outfit', 'sans-serif'],
+              arabic: ['Cairo', 'sans-serif'],
+            },
+            animation: {
+              'bounce-slow': 'bounce 3s infinite',
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            transition: direction 0.3s ease;
+        }
+        h1, h2, h3, .font-outfit {
+            font-family: 'Outfit', sans-serif;
+        }
+        [dir="rtl"] h1, [dir="rtl"] h2, [dir="rtl"] h3, [dir="rtl"] .font-outfit {
+            font-family: 'Cairo', sans-serif;
+        }
+        [dir="rtl"] body {
+            font-family: 'Cairo', sans-serif;
+        }
+        
+        .kinetic-shadow {
+            box-shadow: 0 15px 35px -12px rgba(255, 92, 0, 0.35);
+        }
+
+        .search-bar-container {
+            box-shadow: 0 10px 40px -10px rgba(10, 15, 30, 0.1);
+        }
+
+        .category-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .category-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.08);
+        }
+
+        .hero-bg {
+            background-color: #F8FAFC;
+            background-image: radial-gradient(at 100% 0%, rgba(255, 92, 0, 0.03) 0px, transparent 50%),
+                              radial-gradient(at 0% 100%, rgba(79, 70, 229, 0.03) 0px, transparent 50%);
+        }
+
+        @keyframes bounce-slow {
+          0%, 100% { transform: translateY(0); }
+          50% { transform: translateY(-10px); }
+        }
+        .animate-bounce-slow {
+          animation: bounce-slow 4s infinite ease-in-out;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@^2.45.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
